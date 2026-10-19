@@ -1189,7 +1189,9 @@ msgstr "{name}のプリセットをダウンロード中"
 
 #: src/app.rs:14601
 msgid "The update is installed. Restart your computer to finish it."
-msgstr "アップデートはインストールされました。完了するにはコンピュータを再起動してください。"
+msgstr ""
+"アップデートはインストールされました。完了するにはコンピュータを再起動してく"
+"ださい。"
 
 #: src/app.rs:15836
 msgid "Couldn't start playback"
@@ -4308,8 +4310,11 @@ msgid "Soloist restarts to apply a change."
 msgstr "変更を適用するため、Soloist が再起動します。"
 
 #: src/ui/soloist.rs:861
-msgid "Keep songs at a similar loudness. Off plays each one as it was mastered."
-msgstr "曲の音量をそろえます。オフにすると、マスタリングされたままの音量で再生します。"
+msgid ""
+"Keep songs at a similar loudness. Off plays each one as it was mastered."
+msgstr ""
+"曲の音量をそろえます。オフにすると、マスタリングされたままの音量で再生しま"
+"す。"
 
 #: src/ui/soloist.rs:1002
 msgid "Spotify's default"
@@ -4330,6 +4335,31 @@ msgstr "最高音質"
 #: src/ui/soloist.rs:1006
 msgid "Lossless"
 msgstr "ロスレス"
+
+#: src/ui/sidebar.rs:2187
+msgid "Open"
+msgstr ""
+
+#: src/ui/queue.rs:678
+msgid "Drop here to add to Playing next"
+msgstr ""
+
+#: src/ui/soloist.rs:854
+msgid "Spotify manages it. Soloist doesn't report the format it plays."
+msgstr "Spotifyが管理します。Soloistは再生中のフォーマットを報告しません。"
+
+#: src/ui/dialogs.rs:75
+#, rust-format
+msgid "Delete “{name}”? This removes the playlist from your Jellyfin server."
+msgstr ""
+
+#: src/ui/dialogs.rs:633
+msgid "Rename playlist"
+msgstr ""
+
+#: src/ui/topbar.rs:204
+msgid "Music source"
+msgstr ""
 
 #~ msgid "Otherwise it installs the next time Spotifast starts."
 #~ msgstr ""

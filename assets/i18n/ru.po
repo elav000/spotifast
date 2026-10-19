@@ -4353,8 +4353,11 @@ msgid "Soloist restarts to apply a change."
 msgstr "Soloist перезапускается, чтобы применить изменение."
 
 #: src/ui/soloist.rs:861
-msgid "Keep songs at a similar loudness. Off plays each one as it was mastered."
-msgstr "Выравнивает громкость треков. Если выключено, каждый трек звучит так, как задумано при мастеринге."
+msgid ""
+"Keep songs at a similar loudness. Off plays each one as it was mastered."
+msgstr ""
+"Выравнивает громкость треков. Если выключено, каждый трек звучит так, как "
+"задумано при мастеринге."
 
 #: src/ui/soloist.rs:1002
 msgid "Spotify's default"
@@ -4375,6 +4378,31 @@ msgstr "Очень высокое"
 #: src/ui/soloist.rs:1006
 msgid "Lossless"
 msgstr "Без потерь"
+
+#: src/ui/sidebar.rs:2187
+msgid "Open"
+msgstr ""
+
+#: src/ui/queue.rs:678
+msgid "Drop here to add to Playing next"
+msgstr ""
+
+#: src/ui/soloist.rs:854
+msgid "Spotify manages it. Soloist doesn't report the format it plays."
+msgstr "Управляется Spotify. Soloist не сообщает формат воспроизведения."
+
+#: src/ui/dialogs.rs:75
+#, rust-format
+msgid "Delete “{name}”? This removes the playlist from your Jellyfin server."
+msgstr ""
+
+#: src/ui/dialogs.rs:633
+msgid "Rename playlist"
+msgstr ""
+
+#: src/ui/topbar.rs:204
+msgid "Music source"
+msgstr ""
 
 #~ msgid "Otherwise it installs the next time Spotifast starts."
 #~ msgstr "Иначе оно установится при следующем запуске Spotifast."

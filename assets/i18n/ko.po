@@ -4256,8 +4256,10 @@ msgid "Soloist restarts to apply a change."
 msgstr "변경 사항을 적용하기 위해 Soloist가 다시 시작됩니다."
 
 #: src/ui/soloist.rs:861
-msgid "Keep songs at a similar loudness. Off plays each one as it was mastered."
-msgstr "곡의 음량을 비슷하게 맞춥니다. 끄면 각 곡을 마스터링된 그대로 재생합니다."
+msgid ""
+"Keep songs at a similar loudness. Off plays each one as it was mastered."
+msgstr ""
+"곡의 음량을 비슷하게 맞춥니다. 끄면 각 곡을 마스터링된 그대로 재생합니다."
 
 #: src/ui/soloist.rs:1002
 msgid "Spotify's default"
@@ -4278,6 +4280,31 @@ msgstr "매우 높음"
 #: src/ui/soloist.rs:1006
 msgid "Lossless"
 msgstr "무손실"
+
+#: src/ui/sidebar.rs:2187
+msgid "Open"
+msgstr ""
+
+#: src/ui/queue.rs:678
+msgid "Drop here to add to Playing next"
+msgstr ""
+
+#: src/ui/soloist.rs:854
+msgid "Spotify manages it. Soloist doesn't report the format it plays."
+msgstr "Spotify가 관리합니다. Soloist는 재생 중인 형식을 알려 주지 않습니다."
+
+#: src/ui/dialogs.rs:75
+#, rust-format
+msgid "Delete “{name}”? This removes the playlist from your Jellyfin server."
+msgstr ""
+
+#: src/ui/dialogs.rs:633
+msgid "Rename playlist"
+msgstr ""
+
+#: src/ui/topbar.rs:204
+msgid "Music source"
+msgstr ""
 
 #~ msgid "Otherwise it installs the next time Spotifast starts."
 #~ msgstr "지금 다시 시작하지 않으면 다음에 Spotifast를 시작할 때 설치됩니다."

@@ -1203,7 +1203,8 @@ msgstr "Presets van {name} worden gedownload"
 
 #: src/app.rs:14601
 msgid "The update is installed. Restart your computer to finish it."
-msgstr "De update is geïnstalleerd. Start je computer opnieuw op om hem af te ronden."
+msgstr ""
+"De update is geïnstalleerd. Start je computer opnieuw op om hem af te ronden."
 
 #: src/app.rs:15836
 msgid "Couldn't start playback"
@@ -4334,8 +4335,11 @@ msgid "Soloist restarts to apply a change."
 msgstr "Soloist start opnieuw om een wijziging toe te passen."
 
 #: src/ui/soloist.rs:861
-msgid "Keep songs at a similar loudness. Off plays each one as it was mastered."
-msgstr "Houdt nummers op een vergelijkbaar volume. Uit speelt elk nummer af zoals het is gemasterd."
+msgid ""
+"Keep songs at a similar loudness. Off plays each one as it was mastered."
+msgstr ""
+"Houdt nummers op een vergelijkbaar volume. Uit speelt elk nummer af zoals "
+"het is gemasterd."
 
 #: src/ui/soloist.rs:1002
 msgid "Spotify's default"
@@ -4356,6 +4360,31 @@ msgstr "Zeer hoog"
 #: src/ui/soloist.rs:1006
 msgid "Lossless"
 msgstr "Verliesvrij"
+
+#: src/ui/sidebar.rs:2187
+msgid "Open"
+msgstr ""
+
+#: src/ui/queue.rs:678
+msgid "Drop here to add to Playing next"
+msgstr ""
+
+#: src/ui/soloist.rs:854
+msgid "Spotify manages it. Soloist doesn't report the format it plays."
+msgstr "Spotify regelt dit. Soloist meldt niet welk formaat het afspeelt."
+
+#: src/ui/dialogs.rs:75
+#, rust-format
+msgid "Delete “{name}”? This removes the playlist from your Jellyfin server."
+msgstr ""
+
+#: src/ui/dialogs.rs:633
+msgid "Rename playlist"
+msgstr ""
+
+#: src/ui/topbar.rs:204
+msgid "Music source"
+msgstr ""
 
 #~ msgid "Otherwise it installs the next time Spotifast starts."
 #~ msgstr ""

@@ -4381,11 +4381,11 @@ msgstr "Без потерь"
 
 #: src/ui/sidebar.rs:2187
 msgid "Open"
-msgstr ""
+msgstr "Открыть"
 
-#: src/ui/queue.rs:678
+#: src/ui/queue.rs:679
 msgid "Drop here to add to Playing next"
-msgstr ""
+msgstr "Перетащите сюда, чтобы добавить в очередь"
 
 #: src/ui/soloist.rs:854
 msgid "Spotify manages it. Soloist doesn't report the format it plays."
@@ -4394,15 +4394,14 @@ msgstr "Управляется Spotify. Soloist не сообщает форма
 #: src/ui/dialogs.rs:75
 #, rust-format
 msgid "Delete “{name}”? This removes the playlist from your Jellyfin server."
-msgstr ""
+msgstr "Удалить «{name}»? Плейлист будет удалён с вашего сервера Jellyfin."
 
 #: src/ui/dialogs.rs:633
 msgid "Rename playlist"
-msgstr ""
+msgstr "Переименовать плейлист"
 
-#: src/ui/topbar.rs:204
-msgid "Music source"
-msgstr ""
+#~ msgid "Music source"
+#~ msgstr "Источник музыки"
 
 #~ msgid "Otherwise it installs the next time Spotifast starts."
 #~ msgstr "Иначе оно установится при следующем запуске Spotifast."
@@ -4897,3 +4896,26 @@ msgstr ""
 
 #~ msgid "Reduce lyrics motion"
 #~ msgstr "Уменьшить анимацию текста"
+
+#, rust-format
+#~ msgid ""
+#~ "Installed skins are in {folder}. Find more at the Winamp Skin Museum."
+#~ msgstr ""
+#~ "Установленные скины лежат в {folder}. Другие можно найти в Winamp Skin "
+#~ "Museum."
+
+#, rust-format
+#~ msgid ""
+#~ "Now showing {skin}. Another one is picked each time the mini player opens."
+#~ msgstr "Сейчас: {skin}. При каждом открытии мини-плеера выбирается другой."
+
+#, rust-format
+#~ msgid ""
+#~ "If Spotify says “Invalid redirect URI”, add {uri} to your app exactly, "
+#~ "save, and sign in again."
+#~ msgstr ""
+#~ "Если Spotify пишет «Invalid redirect URI», добавь {uri} в своё приложение "
+#~ "точно в таком виде, сохрани и войди снова."
+
+#~ msgid "Size: 2x, 3x, 4x"
+#~ msgstr "Размер: 2x, 3x, 4x"

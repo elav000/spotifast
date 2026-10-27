@@ -4351,11 +4351,11 @@ msgstr "Kayıpsız"
 
 #: src/ui/sidebar.rs:2187
 msgid "Open"
-msgstr ""
+msgstr "Aç"
 
-#: src/ui/queue.rs:678
+#: src/ui/queue.rs:679
 msgid "Drop here to add to Playing next"
-msgstr ""
+msgstr "Sıradakilere eklemek için buraya bırakın"
 
 #: src/ui/soloist.rs:854
 msgid "Spotify manages it. Soloist doesn't report the format it plays."
@@ -4364,15 +4364,14 @@ msgstr "Spotify yönetir. Soloist çaldığı biçimi bildirmez."
 #: src/ui/dialogs.rs:75
 #, rust-format
 msgid "Delete “{name}”? This removes the playlist from your Jellyfin server."
-msgstr ""
+msgstr "“{name}” silinsin mi? Çalma listesi Jellyfin sunucunuzdan kaldırılır."
 
 #: src/ui/dialogs.rs:633
 msgid "Rename playlist"
-msgstr ""
+msgstr "Çalma listesini yeniden adlandır"
 
-#: src/ui/topbar.rs:204
-msgid "Music source"
-msgstr ""
+#~ msgid "Music source"
+#~ msgstr "Müzik kaynağı"
 
 #~ msgid "Otherwise it installs the next time Spotifast starts."
 #~ msgstr "Aksi halde Spotifast bir sonraki açılışta yüklenir."
@@ -4856,3 +4855,28 @@ msgstr ""
 #~ msgid "Spotify does not let apps remove one queued song."
 #~ msgstr ""
 #~ "Spotify uygulamaların sıradan tek bir şarkıyı kaldırmasına izin vermiyor."
+
+#, rust-format
+#~ msgid ""
+#~ "Installed skins are in {folder}. Find more at the Winamp Skin Museum."
+#~ msgstr ""
+#~ "Yüklü temalar {folder} konumundadır. Daha fazlasını Winamp Skin Museum'da "
+#~ "bulabilirsiniz."
+
+#, rust-format
+#~ msgid ""
+#~ "Now showing {skin}. Another one is picked each time the mini player opens."
+#~ msgstr ""
+#~ "Şu anda {skin} gösteriliyor. Mini çalar her açıldığında başka biri "
+#~ "seçilir."
+
+#, rust-format
+#~ msgid ""
+#~ "If Spotify says “Invalid redirect URI”, add {uri} to your app exactly, "
+#~ "save, and sign in again."
+#~ msgstr ""
+#~ "Spotify “Invalid redirect URI” derse {uri} adresini uygulamanıza tam "
+#~ "olarak ekleyin, kaydedin ve yeniden giriş yapın."
+
+#~ msgid "Size: 2x, 3x, 4x"
+#~ msgstr "Boyut: 2x, 3x, 4x"

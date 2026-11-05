@@ -4400,6 +4400,15 @@ msgstr "Удалить «{name}»? Плейлист будет удалён с �
 msgid "Rename playlist"
 msgstr "Переименовать плейлист"
 
+#: src/i18n.rs:293
+msgid "Built with Spotifast"
+msgstr "Built with Spotifast"
+
+#: src/ui/settings.rs:2703
+#, rust-format
+msgid "Built with {project}. Not affiliated with Spotify."
+msgstr "Built with {project}. Not affiliated with Spotify."
+
 #~ msgid "Music source"
 #~ msgstr "Источник музыки"
 
@@ -4919,3 +4928,6 @@ msgstr "Переименовать плейлист"
 
 #~ msgid "Size: 2x, 3x, 4x"
 #~ msgstr "Размер: 2x, 3x, 4x"
+
+#~ msgid "Built with Spotifast. Not affiliated with Spotify."
+#~ msgstr "Built with Spotifast. Not affiliated with Spotify."

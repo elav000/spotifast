@@ -4403,6 +4403,15 @@ msgstr "Usunąć „{name}”? Ta playlista zostanie usunięta z serwera Jellyfi
 msgid "Rename playlist"
 msgstr "Zmień nazwę playlisty"
 
+#: src/i18n.rs:293
+msgid "Built with Spotifast"
+msgstr "Built with Spotifast"
+
+#: src/ui/settings.rs:2703
+#, rust-format
+msgid "Built with {project}. Not affiliated with Spotify."
+msgstr "Built with {project}. Not affiliated with Spotify."
+
 #~ msgid "Music source"
 #~ msgstr "Źródło muzyki"
 
@@ -4927,3 +4936,6 @@ msgstr "Zmień nazwę playlisty"
 
 #~ msgid "Size: 2x, 3x, 4x"
 #~ msgstr "Rozmiar: 2x, 3x, 4x"
+
+#~ msgid "Built with Spotifast. Not affiliated with Spotify."
+#~ msgstr "Built with Spotifast. Not affiliated with Spotify."

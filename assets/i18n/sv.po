@@ -4345,6 +4345,15 @@ msgstr "Ta bort ”{name}”? Spellistan tas bort från din Jellyfin-server."
 msgid "Rename playlist"
 msgstr "Byt namn på spellistan"
 
+#: src/i18n.rs:293
+msgid "Built with Spotifast"
+msgstr "Built with Spotifast"
+
+#: src/ui/settings.rs:2703
+#, rust-format
+msgid "Built with {project}. Not affiliated with Spotify."
+msgstr "Built with {project}. Not affiliated with Spotify."
+
 #~ msgid "Music source"
 #~ msgstr "Musikkälla"
 
@@ -4859,3 +4868,6 @@ msgstr "Byt namn på spellistan"
 
 #~ msgid "Size: 2x, 3x, 4x"
 #~ msgstr "Storlek: 2x, 3x, 4x"
+
+#~ msgid "Built with Spotifast. Not affiliated with Spotify."
+#~ msgstr "Built with Spotifast. Not affiliated with Spotify."

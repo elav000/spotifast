@@ -4213,6 +4213,15 @@ msgstr "删除“{name}”？这会从你的 Jellyfin 服务器移除此播放�
 msgid "Rename playlist"
 msgstr "重命名播放列表"
 
+#: src/i18n.rs:293
+msgid "Built with Spotifast"
+msgstr "Built with Spotifast"
+
+#: src/ui/settings.rs:2703
+#, rust-format
+msgid "Built with {project}. Not affiliated with Spotify."
+msgstr "Built with {project}. Not affiliated with Spotify."
+
 #~ msgid "Music source"
 #~ msgstr "音乐来源"
 
@@ -4683,3 +4692,6 @@ msgstr "重命名播放列表"
 
 #~ msgid "Size: 2x, 3x, 4x"
 #~ msgstr "大小：2x、3x、4x"
+
+#~ msgid "Built with Spotifast. Not affiliated with Spotify."
+#~ msgstr "Built with Spotifast. Not affiliated with Spotify."

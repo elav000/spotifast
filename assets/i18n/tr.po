@@ -4419,6 +4419,10 @@ msgstr "Yeniden adlandır"
 msgid "Delete playlist"
 msgstr "Çalma listesini sil"
 
+#: src/provider/detail.rs:514
+msgid "Favorited"
+msgstr "Favorilerde"
+
 #~ msgid "Music source"
 #~ msgstr "Müzik kaynağı"
 

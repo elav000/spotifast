@@ -4437,6 +4437,10 @@ msgstr "Rinomina"
 msgid "Delete playlist"
 msgstr "Elimina playlist"
 
+#: src/provider/detail.rs:514
+msgid "Favorited"
+msgstr "Nei preferiti"
+
 #~ msgid "Music source"
 #~ msgstr "Sorgente musicale"
 

@@ -4351,6 +4351,10 @@ msgstr "이름 바꾸기"
 msgid "Delete playlist"
 msgstr "재생목록 삭제"
 
+#: src/provider/detail.rs:514
+msgid "Favorited"
+msgstr "즐겨찾기"
+
 #~ msgid "Music source"
 #~ msgstr "음악 소스"
 

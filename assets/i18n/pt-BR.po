@@ -4421,6 +4421,10 @@ msgstr "Renomear"
 msgid "Delete playlist"
 msgstr "Excluir playlist"
 
+#: src/provider/detail.rs:514
+msgid "Favorited"
+msgstr "Favorito"
+
 #~ msgid "Music source"
 #~ msgstr "Fonte de música"
 

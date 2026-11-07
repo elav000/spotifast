@@ -4407,6 +4407,10 @@ msgstr "名前を変更"
 msgid "Delete playlist"
 msgstr "プレイリストを削除"
 
+#: src/provider/detail.rs:514
+msgid "Favorited"
+msgstr "お気に入り"
+
 #~ msgid "Music source"
 #~ msgstr "音楽ソース"
 

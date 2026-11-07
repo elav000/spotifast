@@ -4460,6 +4460,10 @@ msgstr "Перейменувати"
 msgid "Delete playlist"
 msgstr "Видалити плейлист"
 
+#: src/provider/detail.rs:514
+msgid "Favorited"
+msgstr "В обраному"
+
 #~ msgid "Music source"
 #~ msgstr "Джерело музики"
 

@@ -4262,6 +4262,10 @@ msgstr "重命名"
 msgid "Delete playlist"
 msgstr "删除播放列表"
 
+#: src/provider/detail.rs:514
+msgid "Favorited"
+msgstr "已收藏"
+
 #~ msgid "Music source"
 #~ msgstr "音乐来源"
 

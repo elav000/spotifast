@@ -4311,6 +4311,22 @@ msgstr "Built with Spotifast"
 msgid "Built with {project}. Not affiliated with Spotify."
 msgstr "Built with {project}. Not affiliated with Spotify."
 
+#: src/ui/collection.rs:678 src/ui/collection.rs:3172
+msgid "Disc"
+msgstr "디스크"
+
+#: src/ui/search.rs:804
+msgid "All collections"
+msgstr "모든 컬렉션"
+
+#: src/ui/search.rs:816
+msgid "Search in"
+msgstr "검색 위치"
+
+#: src/ui/search.rs:842
+msgid "Search collection"
+msgstr "컬렉션 검색"
+
 #~ msgid "Music source"
 #~ msgstr "음악 소스"
 

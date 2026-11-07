@@ -4412,6 +4412,22 @@ msgstr "Built with Spotifast"
 msgid "Built with {project}. Not affiliated with Spotify."
 msgstr "Built with {project}. Not affiliated with Spotify."
 
+#: src/ui/collection.rs:678 src/ui/collection.rs:3172
+msgid "Disc"
+msgstr "Dysk"
+
+#: src/ui/search.rs:804
+msgid "All collections"
+msgstr "Wszystkie kolekcje"
+
+#: src/ui/search.rs:816
+msgid "Search in"
+msgstr "Szukaj w"
+
+#: src/ui/search.rs:842
+msgid "Search collection"
+msgstr "Przeszukaj kolekcję"
+
 #~ msgid "Music source"
 #~ msgstr "Źródło muzyki"
 

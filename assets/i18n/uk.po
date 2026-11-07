@@ -4464,6 +4464,27 @@ msgstr "Видалити плейлист"
 msgid "Favorited"
 msgstr "В обраному"
 
+#: src/ui/settings.rs:705
+msgid "Additional providers"
+msgstr "Додаткові провайдери"
+
+#: src/ui/settings.rs:707 src/ui/topbar.rs:153 src/ui/topbar.rs:167
+#: src/ui/topbar.rs:177
+msgid "Jellyfin"
+msgstr "Jellyfin"
+
+#: src/ui/settings.rs:708
+msgid "Connect and manage Jellyfin music servers."
+msgstr "Підключайте музичні сервери Jellyfin і керуйте ними."
+
+#: src/ui/topbar.rs:139
+msgid "Spotify"
+msgstr "Spotify"
+
+#: src/ui/topbar.rs:617
+msgid "Provider"
+msgstr "Провайдер"
+
 #~ msgid "Music source"
 #~ msgstr "Джерело музики"
 

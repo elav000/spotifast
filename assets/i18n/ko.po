@@ -4355,6 +4355,27 @@ msgstr "재생목록 삭제"
 msgid "Favorited"
 msgstr "즐겨찾기"
 
+#: src/ui/settings.rs:705
+msgid "Additional providers"
+msgstr "추가 제공업체"
+
+#: src/ui/settings.rs:707 src/ui/topbar.rs:153 src/ui/topbar.rs:167
+#: src/ui/topbar.rs:177
+msgid "Jellyfin"
+msgstr "Jellyfin"
+
+#: src/ui/settings.rs:708
+msgid "Connect and manage Jellyfin music servers."
+msgstr "Jellyfin 음악 서버에 연결하고 관리합니다."
+
+#: src/ui/topbar.rs:139
+msgid "Spotify"
+msgstr "Spotify"
+
+#: src/ui/topbar.rs:617
+msgid "Provider"
+msgstr "제공업체"
+
 #~ msgid "Music source"
 #~ msgstr "음악 소스"
 

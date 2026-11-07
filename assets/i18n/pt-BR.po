@@ -4425,6 +4425,27 @@ msgstr "Excluir playlist"
 msgid "Favorited"
 msgstr "Favorito"
 
+#: src/ui/settings.rs:705
+msgid "Additional providers"
+msgstr "Provedores adicionais"
+
+#: src/ui/settings.rs:707 src/ui/topbar.rs:153 src/ui/topbar.rs:167
+#: src/ui/topbar.rs:177
+msgid "Jellyfin"
+msgstr "Jellyfin"
+
+#: src/ui/settings.rs:708
+msgid "Connect and manage Jellyfin music servers."
+msgstr "Conecte e gerencie servidores de música Jellyfin."
+
+#: src/ui/topbar.rs:139
+msgid "Spotify"
+msgstr "Spotify"
+
+#: src/ui/topbar.rs:617
+msgid "Provider"
+msgstr "Provedor"
+
 #~ msgid "Music source"
 #~ msgstr "Fonte de música"
 

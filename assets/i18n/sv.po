@@ -4370,6 +4370,30 @@ msgstr "Sök i"
 msgid "Search collection"
 msgstr "Sök i samling"
 
+#: src/provider/detail.rs:424 src/provider/detail.rs:516
+msgid "Remove from favorites"
+msgstr "Ta bort från favoriter"
+
+#: src/provider/detail.rs:426 src/provider/detail.rs:518
+msgid "Favorite"
+msgstr "Lägg till i favoriter"
+
+#: src/provider/detail.rs:458 src/provider/detail.rs:549
+msgid "Open in Jellyfin"
+msgstr "Öppna i Jellyfin"
+
+#: src/provider/detail.rs:481
+msgid "Play artist"
+msgstr "Spela artist"
+
+#: src/provider/detail.rs:563
+msgid "Rename"
+msgstr "Byt namn"
+
+#: src/provider/detail.rs:580
+msgid "Delete playlist"
+msgstr "Ta bort spellista"
+
 #~ msgid "Music source"
 #~ msgstr "Musikkälla"
 

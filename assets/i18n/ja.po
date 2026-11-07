@@ -4383,6 +4383,30 @@ msgstr "検索範囲"
 msgid "Search collection"
 msgstr "コレクションを検索"
 
+#: src/provider/detail.rs:424 src/provider/detail.rs:516
+msgid "Remove from favorites"
+msgstr "お気に入りから削除"
+
+#: src/provider/detail.rs:426 src/provider/detail.rs:518
+msgid "Favorite"
+msgstr "お気に入りに追加"
+
+#: src/provider/detail.rs:458 src/provider/detail.rs:549
+msgid "Open in Jellyfin"
+msgstr "Jellyfin で開く"
+
+#: src/provider/detail.rs:481
+msgid "Play artist"
+msgstr "アーティストを再生"
+
+#: src/provider/detail.rs:563
+msgid "Rename"
+msgstr "名前を変更"
+
+#: src/provider/detail.rs:580
+msgid "Delete playlist"
+msgstr "プレイリストを削除"
+
 #~ msgid "Music source"
 #~ msgstr "音楽ソース"
 

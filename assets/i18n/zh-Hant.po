@@ -4244,6 +4244,30 @@ msgstr "搜尋範圍"
 msgid "Search collection"
 msgstr "搜尋合輯"
 
+#: src/provider/detail.rs:424 src/provider/detail.rs:516
+msgid "Remove from favorites"
+msgstr "從收藏中移除"
+
+#: src/provider/detail.rs:426 src/provider/detail.rs:518
+msgid "Favorite"
+msgstr "加入收藏"
+
+#: src/provider/detail.rs:458 src/provider/detail.rs:549
+msgid "Open in Jellyfin"
+msgstr "在 Jellyfin 中開啟"
+
+#: src/provider/detail.rs:481
+msgid "Play artist"
+msgstr "播放藝人"
+
+#: src/provider/detail.rs:563
+msgid "Rename"
+msgstr "重新命名"
+
+#: src/provider/detail.rs:580
+msgid "Delete playlist"
+msgstr "刪除播放清單"
+
 #~ msgid "Music source"
 #~ msgstr "音樂來源"
 

@@ -4413,6 +4413,30 @@ msgstr "Cerca in"
 msgid "Search collection"
 msgstr "Cerca raccolta"
 
+#: src/provider/detail.rs:424 src/provider/detail.rs:516
+msgid "Remove from favorites"
+msgstr "Rimuovi dai preferiti"
+
+#: src/provider/detail.rs:426 src/provider/detail.rs:518
+msgid "Favorite"
+msgstr "Aggiungi ai preferiti"
+
+#: src/provider/detail.rs:458 src/provider/detail.rs:549
+msgid "Open in Jellyfin"
+msgstr "Apri in Jellyfin"
+
+#: src/provider/detail.rs:481
+msgid "Play artist"
+msgstr "Riproduci artista"
+
+#: src/provider/detail.rs:563
+msgid "Rename"
+msgstr "Rinomina"
+
+#: src/provider/detail.rs:580
+msgid "Delete playlist"
+msgstr "Elimina playlist"
+
 #~ msgid "Music source"
 #~ msgstr "Sorgente musicale"
 

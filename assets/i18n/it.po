@@ -4462,6 +4462,46 @@ msgstr "Spotify"
 msgid "Provider"
 msgstr "Provider"
 
+#: src/app.rs:3054
+msgid "The local queue is full (1,000 tracks)."
+msgstr "La coda locale è piena (1.000 brani)."
+
+#: src/app.rs:3787 src/provider/playback/spotify.rs:29
+msgid ""
+"The configured Spotify player could not start. Skipped this queued song."
+msgstr ""
+"Impossibile avviare il lettore Spotify configurato. Questo brano in coda è "
+"stato saltato."
+
+#: src/app.rs:3796
+msgid "The configured Spotify player needs setup. Skipped this queued song."
+msgstr ""
+"Il lettore Spotify configurato deve essere impostato. Questo brano in coda è "
+"stato saltato."
+
+#: src/app.rs:3979
+msgid "Spotify signed out. Skipped this queued song."
+msgstr "Spotify è stato disconnesso. Questo brano in coda è stato saltato."
+
+#: src/app.rs:14538
+msgid "The Spotify player was disabled. Skipped this queued song."
+msgstr ""
+"Il lettore Spotify è stato disattivato. Questo brano in coda è stato saltato."
+
+#: src/provider/playback/jellyfin.rs:14
+msgid ""
+"This queued song's Jellyfin server or account is no longer available. "
+"Skipped it."
+msgstr ""
+"Il server o l’account Jellyfin per questo brano in coda non è più "
+"disponibile. Il brano è stato saltato."
+
+#: src/provider/playback/spotify.rs:20
+msgid "The configured Spotify player is not ready. Skipped this queued song."
+msgstr ""
+"Il lettore Spotify configurato non è pronto. Questo brano in coda è stato "
+"saltato."
+
 #~ msgid "Music source"
 #~ msgstr "Sorgente musicale"
 

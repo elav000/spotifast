@@ -4376,6 +4376,45 @@ msgstr "Spotify"
 msgid "Provider"
 msgstr "제공업체"
 
+#: src/app.rs:3054
+msgid "The local queue is full (1,000 tracks)."
+msgstr "로컬 대기열이 가득 찼습니다(1,000곡)."
+
+#: src/app.rs:3787 src/provider/playback/spotify.rs:29
+msgid ""
+"The configured Spotify player could not start. Skipped this queued song."
+msgstr ""
+"구성된 Spotify 플레이어를 시작할 수 없습니다. 대기열의 이 곡을 건너뛰었습니"
+"다."
+
+#: src/app.rs:3796
+msgid "The configured Spotify player needs setup. Skipped this queued song."
+msgstr ""
+"구성된 Spotify 플레이어를 설정해야 합니다. 대기열의 이 곡을 건너뛰었습니다."
+
+#: src/app.rs:3979
+msgid "Spotify signed out. Skipped this queued song."
+msgstr "Spotify에서 로그아웃되었습니다. 대기열의 이 곡을 건너뛰었습니다."
+
+#: src/app.rs:14538
+msgid "The Spotify player was disabled. Skipped this queued song."
+msgstr ""
+"Spotify 플레이어가 비활성화되었습니다. 대기열의 이 곡을 건너뛰었습니다."
+
+#: src/provider/playback/jellyfin.rs:14
+msgid ""
+"This queued song's Jellyfin server or account is no longer available. "
+"Skipped it."
+msgstr ""
+"대기열의 이 곡에 대한 Jellyfin 서버 또는 계정을 더 이상 사용할 수 없습니다. "
+"이 곡을 건너뛰었습니다."
+
+#: src/provider/playback/spotify.rs:20
+msgid "The configured Spotify player is not ready. Skipped this queued song."
+msgstr ""
+"구성된 Spotify 플레이어가 준비되지 않았습니다. 대기열의 이 곡을 건너뛰었습니"
+"다."
+
 #~ msgid "Music source"
 #~ msgstr "음악 소스"
 

@@ -4484,6 +4484,49 @@ msgstr "Spotify"
 msgid "Provider"
 msgstr "Anbieter"
 
+#: src/app.rs:3054
+msgid "The local queue is full (1,000 tracks)."
+msgstr "Die lokale Warteschlange ist voll (1.000 Titel)."
+
+#: src/app.rs:3787 src/provider/playback/spotify.rs:29
+msgid ""
+"The configured Spotify player could not start. Skipped this queued song."
+msgstr ""
+"Der konfigurierte Spotify-Player konnte nicht gestartet werden. Dieser Titel "
+"in der Warteschlange wurde übersprungen."
+
+#: src/app.rs:3796
+msgid "The configured Spotify player needs setup. Skipped this queued song."
+msgstr ""
+"Der konfigurierte Spotify-Player muss eingerichtet werden. Dieser Titel in "
+"der Warteschlange wurde übersprungen."
+
+#: src/app.rs:3979
+msgid "Spotify signed out. Skipped this queued song."
+msgstr ""
+"Spotify wurde abgemeldet. Dieser Titel in der Warteschlange wurde "
+"übersprungen."
+
+#: src/app.rs:14538
+msgid "The Spotify player was disabled. Skipped this queued song."
+msgstr ""
+"Der Spotify-Player wurde deaktiviert. Dieser Titel in der Warteschlange "
+"wurde übersprungen."
+
+#: src/provider/playback/jellyfin.rs:14
+msgid ""
+"This queued song's Jellyfin server or account is no longer available. "
+"Skipped it."
+msgstr ""
+"Der Jellyfin-Server oder das Konto für diesen Titel in der Warteschlange ist "
+"nicht mehr verfügbar. Der Titel wurde übersprungen."
+
+#: src/provider/playback/spotify.rs:20
+msgid "The configured Spotify player is not ready. Skipped this queued song."
+msgstr ""
+"Der konfigurierte Spotify-Player ist nicht bereit. Dieser Titel in der "
+"Warteschlange wurde übersprungen."
+
 #~ msgid "Music source"
 #~ msgstr "Musikquelle"
 

@@ -4461,6 +4461,45 @@ msgstr "Spotify"
 msgid "Provider"
 msgstr "Fornecedor"
 
+#: src/app.rs:3054
+msgid "The local queue is full (1,000 tracks)."
+msgstr "A fila local está cheia (1 000 músicas)."
+
+#: src/app.rs:3787 src/provider/playback/spotify.rs:29
+msgid ""
+"The configured Spotify player could not start. Skipped this queued song."
+msgstr ""
+"Não foi possível iniciar o leitor Spotify configurado. Esta música na fila "
+"foi ignorada."
+
+#: src/app.rs:3796
+msgid "The configured Spotify player needs setup. Skipped this queued song."
+msgstr ""
+"O leitor Spotify configurado precisa de ser configurado. Esta música na fila "
+"foi ignorada."
+
+#: src/app.rs:3979
+msgid "Spotify signed out. Skipped this queued song."
+msgstr "A sessão do Spotify foi terminada. Esta música na fila foi ignorada."
+
+#: src/app.rs:14538
+msgid "The Spotify player was disabled. Skipped this queued song."
+msgstr "O leitor Spotify foi desativado. Esta música na fila foi ignorada."
+
+#: src/provider/playback/jellyfin.rs:14
+msgid ""
+"This queued song's Jellyfin server or account is no longer available. "
+"Skipped it."
+msgstr ""
+"O servidor ou a conta Jellyfin desta música na fila já não está disponível. "
+"A música foi ignorada."
+
+#: src/provider/playback/spotify.rs:20
+msgid "The configured Spotify player is not ready. Skipped this queued song."
+msgstr ""
+"O leitor Spotify configurado não está pronto. Esta música na fila foi "
+"ignorada."
+
 #~ msgid "Music source"
 #~ msgstr "Fonte de música"
 

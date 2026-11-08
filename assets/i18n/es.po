@@ -4462,6 +4462,46 @@ msgstr "Spotify"
 msgid "Provider"
 msgstr "Proveedor"
 
+#: src/app.rs:3054
+msgid "The local queue is full (1,000 tracks)."
+msgstr "La cola local está llena (1000 canciones)."
+
+#: src/app.rs:3787 src/provider/playback/spotify.rs:29
+msgid ""
+"The configured Spotify player could not start. Skipped this queued song."
+msgstr ""
+"No se pudo iniciar el reproductor de Spotify configurado. Se omitió esta "
+"canción de la cola."
+
+#: src/app.rs:3796
+msgid "The configured Spotify player needs setup. Skipped this queued song."
+msgstr ""
+"El reproductor de Spotify configurado necesita configurarse. Se omitió esta "
+"canción de la cola."
+
+#: src/app.rs:3979
+msgid "Spotify signed out. Skipped this queued song."
+msgstr "Se cerró la sesión de Spotify. Se omitió esta canción de la cola."
+
+#: src/app.rs:14538
+msgid "The Spotify player was disabled. Skipped this queued song."
+msgstr ""
+"Se desactivó el reproductor de Spotify. Se omitió esta canción de la cola."
+
+#: src/provider/playback/jellyfin.rs:14
+msgid ""
+"This queued song's Jellyfin server or account is no longer available. "
+"Skipped it."
+msgstr ""
+"El servidor o la cuenta de Jellyfin de esta canción en cola ya no está "
+"disponible. Se omitió la canción."
+
+#: src/provider/playback/spotify.rs:20
+msgid "The configured Spotify player is not ready. Skipped this queued song."
+msgstr ""
+"El reproductor de Spotify configurado no está listo. Se omitió esta canción "
+"de la cola."
+
 #~ msgid "Music source"
 #~ msgstr "Fuente de música"
 

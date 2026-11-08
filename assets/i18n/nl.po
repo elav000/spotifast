@@ -4457,6 +4457,47 @@ msgstr "Spotify"
 msgid "Provider"
 msgstr "Provider"
 
+#: src/app.rs:3054
+msgid "The local queue is full (1,000 tracks)."
+msgstr "De lokale wachtrij is vol (1.000 nummers)."
+
+#: src/app.rs:3787 src/provider/playback/spotify.rs:29
+msgid ""
+"The configured Spotify player could not start. Skipped this queued song."
+msgstr ""
+"De geconfigureerde Spotify-speler kon niet worden gestart. Dit nummer in de "
+"wachtrij is overgeslagen."
+
+#: src/app.rs:3796
+msgid "The configured Spotify player needs setup. Skipped this queued song."
+msgstr ""
+"De geconfigureerde Spotify-speler moet worden ingesteld. Dit nummer in de "
+"wachtrij is overgeslagen."
+
+#: src/app.rs:3979
+msgid "Spotify signed out. Skipped this queued song."
+msgstr "Spotify is afgemeld. Dit nummer in de wachtrij is overgeslagen."
+
+#: src/app.rs:14538
+msgid "The Spotify player was disabled. Skipped this queued song."
+msgstr ""
+"De Spotify-speler is uitgeschakeld. Dit nummer in de wachtrij is "
+"overgeslagen."
+
+#: src/provider/playback/jellyfin.rs:14
+msgid ""
+"This queued song's Jellyfin server or account is no longer available. "
+"Skipped it."
+msgstr ""
+"De Jellyfin-server of het account voor dit nummer in de wachtrij is niet "
+"meer beschikbaar. Het nummer is overgeslagen."
+
+#: src/provider/playback/spotify.rs:20
+msgid "The configured Spotify player is not ready. Skipped this queued song."
+msgstr ""
+"De geconfigureerde Spotify-speler is niet gereed. Dit nummer in de wachtrij "
+"is overgeslagen."
+
 #~ msgid "Music source"
 #~ msgstr "Muziekbron"
 

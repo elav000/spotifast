@@ -4506,6 +4506,10 @@ msgstr "Reproduzidos com frequência"
 msgid "Music libraries"
 msgstr "Bibliotecas de música"
 
+#: src/ui/search.rs:146
+msgid "Song"
+msgstr "Faixa"
+
 #~ msgid "Music source"
 #~ msgstr "Fonte de música"
 

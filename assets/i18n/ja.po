@@ -4493,6 +4493,10 @@ msgstr "よく再生する項目"
 msgid "Music libraries"
 msgstr "ミュージックライブラリ"
 
+#: src/ui/search.rs:146
+msgid "Song"
+msgstr "曲"
+
 #~ msgid "Music source"
 #~ msgstr "音楽ソース"
 

@@ -4340,6 +4340,10 @@ msgstr "经常播放"
 msgid "Music libraries"
 msgstr "音乐资料库"
 
+#: src/ui/search.rs:146
+msgid "Song"
+msgstr "歌曲"
+
 #~ msgid "Music source"
 #~ msgstr "音乐来源"
 

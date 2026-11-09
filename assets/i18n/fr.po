@@ -4557,6 +4557,10 @@ msgstr "Souvent écoutés"
 msgid "Music libraries"
 msgstr "Bibliothèques musicales"
 
+#: src/ui/search.rs:146
+msgid "Song"
+msgstr "Titre"
+
 #~ msgid "Music source"
 #~ msgstr "Source musicale"
 

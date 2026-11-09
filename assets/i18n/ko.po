@@ -4436,6 +4436,10 @@ msgstr "자주 재생한 항목"
 msgid "Music libraries"
 msgstr "음악 라이브러리"
 
+#: src/ui/search.rs:146
+msgid "Song"
+msgstr "곡"
+
 #~ msgid "Music source"
 #~ msgstr "음악 소스"
 

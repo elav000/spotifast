@@ -4479,6 +4479,10 @@ msgstr "Ofta spelat"
 msgid "Music libraries"
 msgstr "Musikbibliotek"
 
+#: src/ui/search.rs:146
+msgid "Song"
+msgstr "Låt"
+
 #~ msgid "Music source"
 #~ msgstr "Musikkälla"
 

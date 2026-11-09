@@ -4519,6 +4519,10 @@ msgstr "Vaak afgespeeld"
 msgid "Music libraries"
 msgstr "Muziekbibliotheken"
 
+#: src/ui/search.rs:146
+msgid "Song"
+msgstr "Nummer"
+
 #~ msgid "Music source"
 #~ msgstr "Muziekbron"
 

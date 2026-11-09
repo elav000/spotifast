@@ -4533,6 +4533,10 @@ msgstr "Часто прослушиваемые"
 msgid "Music libraries"
 msgstr "Музыкальные библиотеки"
 
+#: src/ui/search.rs:146
+msgid "Song"
+msgstr "Трек"
+
 #~ msgid "Music source"
 #~ msgstr "Источник музыки"
 

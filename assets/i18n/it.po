@@ -4523,6 +4523,10 @@ msgstr "Ascoltati spesso"
 msgid "Music libraries"
 msgstr "Librerie musicali"
 
+#: src/ui/search.rs:146
+msgid "Song"
+msgstr "Brano"
+
 #~ msgid "Music source"
 #~ msgstr "Sorgente musicale"
 

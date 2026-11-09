@@ -4544,6 +4544,10 @@ msgstr "Часто прослуховувані"
 msgid "Music libraries"
 msgstr "Музичні бібліотеки"
 
+#: src/ui/search.rs:146
+msgid "Song"
+msgstr "Трек"
+
 #~ msgid "Music source"
 #~ msgstr "Джерело музики"
 

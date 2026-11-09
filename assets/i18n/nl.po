@@ -4502,6 +4502,23 @@ msgstr ""
 msgid "All providers"
 msgstr "Alle providers"
 
+#: src/ui/home.rs:72
+#, rust-format
+msgid "{title} · {source}"
+msgstr "{title} · {source}"
+
+#: src/ui/home.rs:101
+msgid "Quick access"
+msgstr "Snelle toegang"
+
+#: src/ui/home.rs:166
+msgid "Frequently played"
+msgstr "Vaak afgespeeld"
+
+#: src/ui/home.rs:199
+msgid "Music libraries"
+msgstr "Muziekbibliotheken"
+
 #~ msgid "Music source"
 #~ msgstr "Muziekbron"
 

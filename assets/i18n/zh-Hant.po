@@ -4329,6 +4329,23 @@ msgstr "已設定的 Spotify 播放器尚未就緒。已略過播放佇列中的
 msgid "All providers"
 msgstr "所有供應商"
 
+#: src/ui/home.rs:72
+#, rust-format
+msgid "{title} · {source}"
+msgstr "{title} · {source}"
+
+#: src/ui/home.rs:101
+msgid "Quick access"
+msgstr "快速取用"
+
+#: src/ui/home.rs:166
+msgid "Frequently played"
+msgstr "經常播放"
+
+#: src/ui/home.rs:199
+msgid "Music libraries"
+msgstr "音樂資料庫"
+
 #~ msgid "Music source"
 #~ msgstr "音樂來源"
 

@@ -4476,6 +4476,23 @@ msgstr ""
 msgid "All providers"
 msgstr "すべてのプロバイダー"
 
+#: src/ui/home.rs:72
+#, rust-format
+msgid "{title} · {source}"
+msgstr "{title} · {source}"
+
+#: src/ui/home.rs:101
+msgid "Quick access"
+msgstr "クイックアクセス"
+
+#: src/ui/home.rs:166
+msgid "Frequently played"
+msgstr "よく再生する項目"
+
+#: src/ui/home.rs:199
+msgid "Music libraries"
+msgstr "ミュージックライブラリ"
+
 #~ msgid "Music source"
 #~ msgstr "音楽ソース"
 

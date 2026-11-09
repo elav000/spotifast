@@ -4502,6 +4502,10 @@ msgstr ""
 "Il lettore Spotify configurato non è pronto. Questo brano in coda è stato "
 "saltato."
 
+#: src/ui/topbar.rs:146
+msgid "All providers"
+msgstr "Tutti i provider"
+
 #~ msgid "Music source"
 #~ msgstr "Sorgente musicale"
 

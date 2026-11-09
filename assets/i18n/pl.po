@@ -4516,6 +4516,10 @@ msgstr ""
 "Skonfigurowany odtwarzacz Spotify nie jest gotowy. Pominięto ten utwór w "
 "kolejce."
 
+#: src/ui/topbar.rs:146
+msgid "All providers"
+msgstr "Wszyscy dostawcy"
+
 #~ msgid "Music source"
 #~ msgstr "Źródło muzyki"
 

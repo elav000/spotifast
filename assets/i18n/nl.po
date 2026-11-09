@@ -4498,6 +4498,10 @@ msgstr ""
 "De geconfigureerde Spotify-speler is niet gereed. Dit nummer in de wachtrij "
 "is overgeslagen."
 
+#: src/ui/topbar.rs:146
+msgid "All providers"
+msgstr "Alle providers"
+
 #~ msgid "Music source"
 #~ msgstr "Muziekbron"
 

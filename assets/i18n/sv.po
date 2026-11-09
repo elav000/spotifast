@@ -4458,6 +4458,10 @@ msgstr ""
 "Den konfigurerade Spotify-spelaren är inte redo. Den här låten i kön "
 "hoppades över."
 
+#: src/ui/topbar.rs:146
+msgid "All providers"
+msgstr "Alla leverantörer"
+
 #~ msgid "Music source"
 #~ msgstr "Musikkälla"
 

@@ -4325,6 +4325,10 @@ msgstr ""
 msgid "The configured Spotify player is not ready. Skipped this queued song."
 msgstr "已設定的 Spotify 播放器尚未就緒。已略過播放佇列中的這首歌曲。"
 
+#: src/ui/topbar.rs:146
+msgid "All providers"
+msgstr "所有供應商"
+
 #~ msgid "Music source"
 #~ msgstr "音樂來源"
 

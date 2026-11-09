@@ -4415,6 +4415,10 @@ msgstr ""
 "구성된 Spotify 플레이어가 준비되지 않았습니다. 대기열의 이 곡을 건너뛰었습니"
 "다."
 
+#: src/ui/topbar.rs:146
+msgid "All providers"
+msgstr "모든 제공업체"
+
 #~ msgid "Music source"
 #~ msgstr "음악 소스"
 

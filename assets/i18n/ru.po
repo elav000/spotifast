@@ -4512,6 +4512,10 @@ msgid "The configured Spotify player is not ready. Skipped this queued song."
 msgstr ""
 "Настроенный проигрыватель Spotify не готов. Эта песня в очереди пропущена."
 
+#: src/ui/topbar.rs:146
+msgid "All providers"
+msgstr "Все провайдеры"
+
 #~ msgid "Music source"
 #~ msgstr "Источник музыки"
 

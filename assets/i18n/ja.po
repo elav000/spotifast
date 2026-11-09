@@ -4472,6 +4472,10 @@ msgstr ""
 "設定済みのSpotifyプレーヤーの準備ができていません。キュー内のこの曲をスキップ"
 "しました。"
 
+#: src/ui/topbar.rs:146
+msgid "All providers"
+msgstr "すべてのプロバイダー"
+
 #~ msgid "Music source"
 #~ msgstr "音楽ソース"
 

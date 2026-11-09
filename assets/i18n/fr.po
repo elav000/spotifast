@@ -4536,6 +4536,10 @@ msgstr ""
 "Le lecteur Spotify configuré n’est pas prêt. Ce titre en attente a été "
 "ignoré."
 
+#: src/ui/topbar.rs:146
+msgid "All providers"
+msgstr "Tous les fournisseurs"
+
 #~ msgid "Music source"
 #~ msgstr "Source musicale"
 

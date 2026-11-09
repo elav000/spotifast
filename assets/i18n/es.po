@@ -4502,6 +4502,10 @@ msgstr ""
 "El reproductor de Spotify configurado no está listo. Se omitió esta canción "
 "de la cola."
 
+#: src/ui/topbar.rs:146
+msgid "All providers"
+msgstr "Todos los proveedores"
+
 #~ msgid "Music source"
 #~ msgstr "Fuente de música"
 

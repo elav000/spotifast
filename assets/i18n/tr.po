@@ -4482,6 +4482,10 @@ msgid "The configured Spotify player is not ready. Skipped this queued song."
 msgstr ""
 "Yapılandırılmış Spotify oynatıcısı hazır değil. Kuyruktaki bu parça atlandı."
 
+#: src/ui/topbar.rs:146
+msgid "All providers"
+msgstr "Tüm sağlayıcılar"
+
 #~ msgid "Music source"
 #~ msgstr "Müzik kaynağı"
 

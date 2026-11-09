@@ -4527,6 +4527,10 @@ msgstr ""
 "Der konfigurierte Spotify-Player ist nicht bereit. Dieser Titel in der "
 "Warteschlange wurde übersprungen."
 
+#: src/ui/topbar.rs:146
+msgid "All providers"
+msgstr "Alle Anbieter"
+
 #~ msgid "Music source"
 #~ msgstr "Musikquelle"
 

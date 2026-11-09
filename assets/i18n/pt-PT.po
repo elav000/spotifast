@@ -4500,6 +4500,10 @@ msgstr ""
 "O leitor Spotify configurado não está pronto. Esta música na fila foi "
 "ignorada."
 
+#: src/ui/topbar.rs:146
+msgid "All providers"
+msgstr "Todos os fornecedores"
+
 #~ msgid "Music source"
 #~ msgstr "Fonte de música"
 

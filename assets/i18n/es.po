@@ -4527,6 +4527,14 @@ msgstr "Bibliotecas de música"
 msgid "Song"
 msgstr "Canción"
 
+#: src/ui/sidebar.rs:382
+msgid "Source order"
+msgstr "Orden de las fuentes"
+
+#: src/ui/sidebar.rs:468
+msgid "All sources"
+msgstr "Todas las fuentes"
+
 #~ msgid "Music source"
 #~ msgstr "Fuente de música"
 

@@ -4440,6 +4440,14 @@ msgstr "음악 라이브러리"
 msgid "Song"
 msgstr "곡"
 
+#: src/ui/sidebar.rs:382
+msgid "Source order"
+msgstr "소스 순서"
+
+#: src/ui/sidebar.rs:468
+msgid "All sources"
+msgstr "모든 소스"
+
 #~ msgid "Music source"
 #~ msgstr "음악 소스"
 

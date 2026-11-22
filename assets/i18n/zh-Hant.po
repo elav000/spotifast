@@ -4350,6 +4350,14 @@ msgstr "音樂資料庫"
 msgid "Song"
 msgstr "歌曲"
 
+#: src/ui/sidebar.rs:382
+msgid "Source order"
+msgstr "來源順序"
+
+#: src/ui/sidebar.rs:468
+msgid "All sources"
+msgstr "所有來源"
+
 #~ msgid "Music source"
 #~ msgstr "音樂來源"
 

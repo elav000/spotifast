@@ -4507,6 +4507,14 @@ msgstr "Müzik kitaplıkları"
 msgid "Song"
 msgstr "Şarkı"
 
+#: src/ui/sidebar.rs:382
+msgid "Source order"
+msgstr "Kaynak sırası"
+
+#: src/ui/sidebar.rs:468
+msgid "All sources"
+msgstr "Tüm kaynaklar"
+
 #~ msgid "Music source"
 #~ msgstr "Müzik kaynağı"
 

@@ -4523,6 +4523,14 @@ msgstr "Muziekbibliotheken"
 msgid "Song"
 msgstr "Nummer"
 
+#: src/ui/sidebar.rs:382
+msgid "Source order"
+msgstr "Bronvolgorde"
+
+#: src/ui/sidebar.rs:468
+msgid "All sources"
+msgstr "Alle bronnen"
+
 #~ msgid "Music source"
 #~ msgstr "Muziekbron"
 

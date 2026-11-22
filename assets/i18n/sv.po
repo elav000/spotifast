@@ -4483,6 +4483,14 @@ msgstr "Musikbibliotek"
 msgid "Song"
 msgstr "Låt"
 
+#: src/ui/sidebar.rs:382
+msgid "Source order"
+msgstr "Källordning"
+
+#: src/ui/sidebar.rs:468
+msgid "All sources"
+msgstr "Alla källor"
+
 #~ msgid "Music source"
 #~ msgstr "Musikkälla"
 

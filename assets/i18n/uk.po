@@ -4548,6 +4548,14 @@ msgstr "Музичні бібліотеки"
 msgid "Song"
 msgstr "Трек"
 
+#: src/ui/sidebar.rs:382
+msgid "Source order"
+msgstr "Порядок джерел"
+
+#: src/ui/sidebar.rs:468
+msgid "All sources"
+msgstr "Усі джерела"
+
 #~ msgid "Music source"
 #~ msgstr "Джерело музики"
 

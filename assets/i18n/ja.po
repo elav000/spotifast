@@ -4497,6 +4497,14 @@ msgstr "ミュージックライブラリ"
 msgid "Song"
 msgstr "曲"
 
+#: src/ui/sidebar.rs:382
+msgid "Source order"
+msgstr "ソース順"
+
+#: src/ui/sidebar.rs:468
+msgid "All sources"
+msgstr "すべてのソース"
+
 #~ msgid "Music source"
 #~ msgstr "音楽ソース"
 

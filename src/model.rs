@@ -1109,6 +1109,7 @@ pub enum Dialog {
         /// left untouched on save unless the switch is used.
         public: Option<bool>,
     },
+    ConfirmRemoveJellyfinDownloads(crate::jellyfin::browser::Source),
     ConfirmDeletePlaylist {
         id: String,
         name: String,

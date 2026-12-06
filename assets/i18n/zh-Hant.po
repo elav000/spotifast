@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: Spotifast\n"
 "Report-Msgid-Bugs-To: https://github.com/crmne/spotifast/issues/new?"
 "template=translation.yml\n"
-"POT-Creation-Date: 2026-12-03 16:48-0800\n"
+"POT-Creation-Date: 2026-12-06 13:25-0800\n"
 "PO-Revision-Date: 2026-09-09 13:30+0000\n"
 "Last-Translator: Spotifast contributors\n"
 "Language-Team: Traditional Chinese\n"
@@ -28,13 +28,13 @@ msgstr "暫停 {name}"
 msgid "Play {name}"
 msgstr "播放 {name}"
 
-#: src/ui/sidebar.rs:322 src/app.rs:4986 src/app.rs:30343
+#: src/ui/sidebar.rs:322 src/app.rs:4986 src/app.rs:30345
 #: src/ui/collection.rs:2583 src/ui/collection.rs:2771 src/ui/search.rs:145
 msgid "Playlist"
 msgstr "播放清單"
 
 #: src/ui/sidebar.rs:332 src/ui/friends.rs:304 src/ui/widgets.rs:1118
-#: src/app.rs:4960 src/app.rs:30348 src/ui/collection.rs:2764
+#: src/app.rs:4960 src/app.rs:30350 src/ui/collection.rs:2764
 #: src/ui/home.rs:242 src/ui/keys.rs:380
 msgid "Liked Songs"
 msgstr "已按讚的歌曲"
@@ -88,7 +88,7 @@ msgstr "播放清單 • {owner}"
 msgid "Home"
 msgstr "首頁"
 
-#: src/ui/sidebar.rs:1202 src/app.rs:10705 src/ui/keys.rs:359
+#: src/ui/sidebar.rs:1202 src/app.rs:10706 src/ui/keys.rs:359
 #: src/ui/search.rs:27
 msgid "Search"
 msgstr "搜尋"
@@ -121,7 +121,7 @@ msgstr "搜尋音樂庫"
 msgid "Library"
 msgstr "音樂庫"
 
-#: src/ui/sidebar.rs:1339 src/app.rs:10679 src/model.rs:807
+#: src/ui/sidebar.rs:1339 src/app.rs:10680 src/model.rs:807
 #: src/ui/search.rs:933
 msgid "Playlists"
 msgstr "播放清單"
@@ -252,7 +252,7 @@ msgstr "點按以切換視覺效果"
 msgid "Nothing playing"
 msgstr "未在播放"
 
-#: src/ui/player_bar.rs:446 src/app.rs:12417
+#: src/ui/player_bar.rs:446 src/app.rs:12418
 msgid "Pick a song, album, or playlist"
 msgstr "選擇歌曲、專輯或播放清單"
 
@@ -279,7 +279,7 @@ msgid "Previous"
 msgstr "上一首"
 
 #: src/ui/player_bar.rs:794 src/ui/lyrics.rs:516 src/ui/widgets.rs:3446
-#: src/ui/widgets.rs:3520 src/ui/widgets.rs:3548 src/app.rs:16866
+#: src/ui/widgets.rs:3520 src/ui/widgets.rs:3548 src/app.rs:16868
 #: src/ui/collection.rs:1250
 msgid "Loading…"
 msgstr "載入中…"
@@ -354,19 +354,19 @@ msgstr "歌詞"
 msgid "Listening activity"
 msgstr "收聽動態"
 
-#: src/ui/player_bar.rs:1194
+#: src/ui/player_bar.rs:1189
 msgid "Format"
 msgstr "格式"
 
-#: src/ui/player_bar.rs:1196
+#: src/ui/player_bar.rs:1191
 msgid "lossless"
 msgstr "無損"
 
-#: src/ui/player_bar.rs:1202
+#: src/ui/player_bar.rs:1197
 msgid "Bit depth"
 msgstr "位元深度"
 
-#: src/ui/player_bar.rs:1206
+#: src/ui/player_bar.rs:1202
 msgid "Sample rate"
 msgstr "取樣率"
 
@@ -374,27 +374,27 @@ msgstr "取樣率"
 msgid "Bitrate"
 msgstr "位元率"
 
-#: src/ui/player_bar.rs:1219
+#: src/ui/player_bar.rs:1215
 msgid "Quality tier"
 msgstr "音質等級"
 
-#: src/ui/player_bar.rs:1226
+#: src/ui/player_bar.rs:1218
 msgid "Decoded as"
 msgstr "解碼為"
 
-#: src/ui/player_bar.rs:1231
+#: src/ui/player_bar.rs:1221
 msgid "Output"
 msgstr "輸出"
 
-#: src/ui/player_bar.rs:1234 src/ui/settings.rs:1637
+#: src/ui/player_bar.rs:1225 src/ui/settings.rs:1637
 msgid "Off"
 msgstr "關閉"
 
-#: src/ui/player_bar.rs:1236
+#: src/ui/player_bar.rs:1227
 msgid "On"
 msgstr "開啟"
 
-#: src/ui/player_bar.rs:1241
+#: src/ui/player_bar.rs:1232
 msgid "Normalization"
 msgstr "音量標準化"
 
@@ -741,7 +741,7 @@ msgstr "播放次數"
 msgid "Sort by duration"
 msgstr "依長度排序"
 
-#: src/ui/widgets.rs:3559 src/app.rs:17087 src/app.rs:17101
+#: src/ui/widgets.rs:3559 src/app.rs:17089 src/app.rs:17103
 msgid "Network connection error. Check your connection."
 msgstr "網路連線錯誤。請檢查連線。"
 
@@ -795,7 +795,7 @@ msgid ""
 msgstr "Spotify 主機名稱由 Proxy 解析。本機播放會直接連線。"
 
 #. Translators: shown on the Copy button for a moment after it copied.
-#: src/ui/widgets.rs:4351 src/app.rs:14731
+#: src/ui/widgets.rs:4351 src/app.rs:14732
 msgid "Copied"
 msgstr "已複製"
 
@@ -958,372 +958,372 @@ msgid "Podcast"
 msgstr "Podcast"
 
 #. Translators: {count} is the number of visualizer presets added.
-#: src/app.rs:5729
+#: src/app.rs:5730
 #, rust-format
 msgid "Added {count} MilkDrop preset"
 msgid_plural "Added {count} MilkDrop presets"
 msgstr[0] "已新增 {count} 個 MilkDrop 預設集"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:5750
+#: src/app.rs:5751
 #, rust-format
 msgid "Couldn't fetch presets: {error}"
 msgstr "無法取得預設集：{error}"
 
-#: src/app.rs:5843
+#: src/app.rs:5844
 msgid "Downloading MilkDrop preset packs"
 msgstr "正在下載 MilkDrop 預設集套件"
 
 #. Translators: {folder} is a folder path and {error} is an error message.
-#: src/app.rs:6044
+#: src/app.rs:6045
 #, rust-format
 msgid "Couldn't open {folder}: {error}"
 msgstr "無法開啟 {folder}：{error}"
 
 #. Translators: {skin} is the name of a Winamp skin.
-#: src/app.rs:6336
+#: src/app.rs:6337
 #, rust-format
 msgid "Added {skin} skin"
 msgstr "已新增面板「{skin}」"
 
-#: src/app.rs:6442
+#: src/app.rs:6443
 msgid "Proxy applied. Restarting local playback."
 msgstr "已套用 Proxy，正在重新啟動本機播放。"
 
-#: src/app.rs:6444
+#: src/app.rs:6445
 msgid "Proxy settings applied"
 msgstr "已套用 Proxy 設定"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:6451
+#: src/app.rs:6452
 #, rust-format
 msgid ""
 "Proxy could not be applied: {error}. Previous connection settings are still "
 "in use."
 msgstr "無法套用 Proxy：{error}。仍在使用先前的連線設定。"
 
-#: src/app.rs:8102
+#: src/app.rs:8103
 msgid ""
 "Spotify hasn't confirmed your playlist changes yet. Try refreshing again."
 msgstr "Spotify 尚未確認你的播放清單變更，請再重新整理一次。"
 
-#: src/app.rs:8650
+#: src/app.rs:8651
 msgid "Queue cleared"
 msgstr "已清除待播清單"
 
 #. Translators: Keep {date} unchanged. It is a date in YYYY-MM-DD form.
-#: src/app.rs:8685 src/app.rs:30333
+#: src/app.rs:8686 src/app.rs:30335
 #, rust-format
 msgid "Queue {date}"
 msgstr "待播清單 {date}"
 
-#: src/app.rs:9360 src/ui/login.rs:185
+#: src/app.rs:9361 src/ui/login.rs:185
 msgid "Your Spotify sign-in expired. Please sign in again."
 msgstr "你的 Spotify 登入已過期，請重新登入。"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:9367
+#: src/app.rs:9368
 #, rust-format
 msgid "Couldn't load your profile: {error}"
 msgstr "無法載入你的個人檔案：{error}"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:9430
+#: src/app.rs:9431
 #, rust-format
 msgid "Couldn't list devices: {error}"
 msgstr "無法列出裝置：{error}"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:9923
+#: src/app.rs:9924
 #, rust-format
 msgid "Couldn't load more playlists: {error}"
 msgstr "無法載入更多播放清單：{error}"
 
 #. Translators: {name} is a playlist name.
-#: src/app.rs:10171
+#: src/app.rs:10172
 #, rust-format
 msgid "Created {name}"
 msgstr "已建立 {name}"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:10197
+#: src/app.rs:10198
 #, rust-format
 msgid "Couldn't create the playlist: {error}"
 msgstr "無法建立播放清單：{error}"
 
-#: src/app.rs:10251
+#: src/app.rs:10252
 msgid "Playlist cover updated"
 msgstr "已更新播放清單封面"
 
-#: src/app.rs:10260
+#: src/app.rs:10261
 msgid "Playlist updated"
 msgstr "已更新播放清單"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:10270 src/app.rs:10389
+#: src/app.rs:10271 src/app.rs:10390
 #, rust-format
 msgid "Couldn't update the playlist: {error}"
 msgstr "無法更新播放清單：{error}"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:10345
+#: src/app.rs:10346
 #, rust-format
 msgid "Playlist change failed: {error}"
 msgstr "播放清單變更失敗：{error}"
 
-#: src/app.rs:10373
+#: src/app.rs:10374
 msgid "Added to Your Library"
 msgstr "已加入你的音樂庫"
 
-#: src/app.rs:10375 src/app.rs:10583
+#: src/app.rs:10376 src/app.rs:10584
 msgid "Removed from Your Library"
 msgstr "已從你的音樂庫中移除"
 
-#: src/app.rs:10576
+#: src/app.rs:10577
 msgid "Added to Liked Songs"
 msgstr "已加入已按讚的歌曲"
 
-#: src/app.rs:10578
+#: src/app.rs:10579
 msgid "Removed from Liked Songs"
 msgstr "已從已按讚的歌曲中移除"
 
-#: src/app.rs:10580
+#: src/app.rs:10581
 msgid "Following artist"
 msgstr "已追蹤藝人"
 
-#: src/app.rs:10581
+#: src/app.rs:10582
 msgid "Unfollowed artist"
 msgstr "已取消追蹤藝人"
 
-#: src/app.rs:10582
+#: src/app.rs:10583
 msgid "Saved to Your Library"
 msgstr "已儲存至你的音樂庫"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:10597
+#: src/app.rs:10598
 #, rust-format
 msgid "Couldn't update your library: {error}"
 msgstr "無法更新你的音樂庫：{error}"
 
 #. Translators: {query} is the words someone searched for.
-#: src/app.rs:10649
+#: src/app.rs:10650
 #, rust-format
 msgid "Nothing on Spotify matches “{query}”"
 msgstr "Spotify 上沒有與「{query}」相符的內容"
 
 #. Translators: {query} is the words someone searched for; {error} is an error message.
-#: src/app.rs:10657
+#: src/app.rs:10658
 #, rust-format
 msgid "Couldn't search for “{query}”: {error}"
 msgstr "無法搜尋「{query}」：{error}"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:10933
+#: src/app.rs:10934
 #, rust-format
 msgid "Cannot open this song: {error}"
 msgstr "無法開啟這首歌曲：{error}"
 
-#: src/app.rs:10947
+#: src/app.rs:10948
 msgid "This episode's podcast is not on Spotify"
 msgstr "這個單集所屬的 Podcast 不在 Spotify 上"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:10952
+#: src/app.rs:10953
 #, rust-format
 msgid "Cannot open this episode: {error}"
 msgstr "無法開啟這個單集：{error}"
 
-#: src/app.rs:11006
+#: src/app.rs:11007
 msgid "Choose a device from the devices menu first."
 msgstr "請先從裝置選單中選擇裝置。"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:11030
+#: src/app.rs:11031
 #, rust-format
 msgid "Couldn't switch device: {error}"
 msgstr "無法切換裝置：{error}"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:11041 src/app.rs:11065
+#: src/app.rs:11042 src/app.rs:11066
 #, rust-format
 msgid "Couldn't add to queue: {error}"
 msgstr "無法加入待播清單：{error}"
 
-#: src/app.rs:11236
+#: src/app.rs:11237
 msgid "This song's album is not on Spotify"
 msgstr "這首歌曲所屬的專輯不在 Spotify 上"
 
-#: src/app.rs:11253
+#: src/app.rs:11254
 msgid "Spotifast cannot open this kind of Spotify link"
 msgstr "Spotifast 無法開啟這類 Spotify 連結"
 
-#: src/app.rs:11519
+#: src/app.rs:11520
 msgid "Nothing is playing. Pick something first"
 msgstr "目前沒有播放任何內容，請先選擇要播放的內容"
 
-#: src/app.rs:11967
+#: src/app.rs:11968
 msgid "Choose a device, or enable playback on this computer"
 msgstr "請選擇裝置，或在這台電腦上啟用播放"
 
-#: src/app.rs:12349 src/app.rs:12400 src/app.rs:12405
+#: src/app.rs:12350 src/app.rs:12401 src/app.rs:12406
 msgid "Pick something to play"
 msgstr "選擇要播放的內容"
 
 #. Translators: {name} is an album name.
-#: src/app.rs:12874
+#: src/app.rs:12875
 #, rust-format
 msgid "Loading {name} to queue…"
 msgstr "正在將 {name} 載入待播清單…"
 
-#: src/app.rs:12893
+#: src/app.rs:12894
 msgid "Playback device changed. Add the album to queue again"
 msgstr "播放裝置已變更，請重新將專輯加入待播清單"
 
-#: src/app.rs:12902 src/app.rs:12920 src/app.rs:12929
+#: src/app.rs:12903 src/app.rs:12921 src/app.rs:12930
 msgid "Couldn't load the album's songs in order. Try again"
 msgstr "無法依順序載入專輯中的歌曲，請再試一次"
 
 #. Translators: {name} is an album name and {error} is an error message.
-#: src/app.rs:12909
+#: src/app.rs:12910
 #, rust-format
 msgid "Couldn't add {name} to queue: {error}"
 msgstr "無法將 {name} 加入待播清單：{error}"
 
-#: src/app.rs:12975
+#: src/app.rs:12976
 msgid "This album has no playable songs to queue"
 msgstr "這張專輯沒有可加入待播清單的歌曲"
 
 #. Translators: {count} is a number of songs and {name} is an album name.
-#: src/app.rs:12984
+#: src/app.rs:12985
 #, rust-format
 msgid "{count} song from {name} added to queue"
 msgid_plural "{count} songs from {name} added to queue"
 msgstr[0] "已將 {name} 中的 {count} 首歌曲加入待播清單"
 
 #. Translators: {count} is a number of songs.
-#: src/app.rs:13042
+#: src/app.rs:13043
 #, rust-format
 msgid "{count} song added to queue"
 msgid_plural "{count} songs added to queue"
 msgstr[0] "已將 {count} 首歌曲加入待播清單"
 
 #. Translators: {name} is a song, episode, album, or playlist name.
-#: src/app.rs:13084 src/app.rs:13092
+#: src/app.rs:13085 src/app.rs:13093
 #, rust-format
 msgid "{name} added to queue"
 msgstr "已將 {name} 加入待播清單"
 
-#: src/app.rs:13689
+#: src/app.rs:13690
 msgid "The clipboard has no Spotify song links"
 msgstr "剪貼簿中沒有 Spotify 歌曲連結"
 
 #. Translators: {count} is the number of pasted links that failed.
-#: src/app.rs:13770
+#: src/app.rs:13771
 #, rust-format
 msgid "{count} pasted link could not be added"
 msgid_plural "{count} pasted links could not be added"
 msgstr[0] "有 {count} 個貼上的連結無法加入"
 
-#: src/app.rs:14652
+#: src/app.rs:14653
 msgid "Spotify doesn't let apps remove a playlist description, so it was kept"
 msgstr "Spotify 不允許應用程式移除播放清單說明，因此說明已保留"
 
-#: src/app.rs:14725 src/app.rs:14744
+#: src/app.rs:14726 src/app.rs:14745
 msgid "Link copied"
 msgstr "已複製連結"
 
 #. Translators: {count} is a number of song links, always more than one.
-#: src/app.rs:14748
+#: src/app.rs:14749
 #, rust-format
 msgid "{count} link copied"
 msgid_plural "{count} links copied"
 msgstr[0] "已複製 {count} 個連結"
 
-#: src/app.rs:15065
+#: src/app.rs:15066
 msgid ""
 "Spotify doesn't let apps reorder your playlists, so this order is saved on "
 "this computer"
 msgstr ""
 "Spotify 不允許應用程式重新排列你的播放清單，因此這個順序會儲存在這台電腦上"
 
-#: src/app.rs:15223
+#: src/app.rs:15224
 msgid "The Spotify player was disabled. Skipped this queued song."
 msgstr "Spotify 播放器已停用。已略過播放佇列中的這首歌曲。"
 
-#: src/app.rs:15253
+#: src/app.rs:15254
 msgid "Restarting local playback"
 msgstr "正在重新啟動本機播放"
 
-#: src/app.rs:15289
+#: src/app.rs:15290
 msgid "Local playback needs Spotify Premium"
 msgstr "本機播放需要 Spotify Premium"
 
-#: src/app.rs:15341
+#: src/app.rs:15342
 msgid "Play history cleared"
 msgstr "已清除播放紀錄"
 
 #. Translators: {name} is the name of a visualizer preset pack.
-#: src/app.rs:15663
+#: src/app.rs:15664
 #, rust-format
 msgid "Downloading {name} presets"
 msgstr "正在下載 {name} 預設集"
 
-#: src/app.rs:15742
+#: src/app.rs:15743
 msgid "The update is installed. Restart your computer to finish it."
 msgstr "更新已安裝。請重新啟動電腦以完成更新。"
 
-#: src/app.rs:17021
+#: src/app.rs:17023
 msgid "Couldn't start playback"
 msgstr "無法開始播放"
 
-#: src/app.rs:17022
+#: src/app.rs:17024
 msgid "Couldn't pause"
 msgstr "無法暫停"
 
-#: src/app.rs:17023
+#: src/app.rs:17025
 msgid "Couldn't skip"
 msgstr "無法跳過"
 
-#: src/app.rs:17024
+#: src/app.rs:17026
 msgid "Couldn't go back"
 msgstr "無法返回"
 
-#: src/app.rs:17025
+#: src/app.rs:17027
 msgid "Couldn't seek"
 msgstr "無法調整播放位置"
 
-#: src/app.rs:17026
+#: src/app.rs:17028
 msgid "Couldn't change the volume"
 msgstr "無法調整音量"
 
-#: src/app.rs:17027
+#: src/app.rs:17029
 msgid "Couldn't change shuffle"
 msgstr "無法切換隨機播放"
 
-#: src/app.rs:17028
+#: src/app.rs:17030
 msgid "Couldn't change repeat"
 msgstr "無法切換重複播放"
 
-#: src/app.rs:17071 src/ui/mod.rs:529
+#: src/app.rs:17073 src/ui/mod.rs:529
 msgid "Spotify won't let this computer play this song right now."
 msgstr "Spotify 現在不讓這台電腦播放這首歌。"
 
-#: src/app.rs:17078
+#: src/app.rs:17080
 msgid ""
 "No audio output device was found. Connect or enable one, then press play "
 "again."
 msgstr "找不到音訊輸出裝置。請連接或啟用一個裝置，然後再按一次播放。"
 
-#: src/app.rs:17092
+#: src/app.rs:17094
 msgid ""
 "Spotify doesn't make this playlist's songs available to third-party apps."
 msgstr "Spotify 不提供這個播放清單的歌曲給第三方應用程式。"
 
-#: src/app.rs:17238
+#: src/app.rs:17240
 msgid "Spotify sign-in expired. Sign in again, then retry the cover upload."
 msgstr "Spotify 登入已過期。請重新登入，然後再次嘗試上傳封面。"
 
-#: src/app.rs:17243
+#: src/app.rs:17245
 msgid ""
 "Spotify refused this cover. Check that you own the playlist, then sign in "
 "again to grant image upload permission. If you use your own Client ID, "
@@ -1332,19 +1332,19 @@ msgstr ""
 "Spotify 拒絕了這張封面。請確認你是播放清單的擁有者，然後重新登入以授予上傳圖"
 "片的權限。如果使用你自己的 Client ID，也請在設定中重新授權。"
 
-#: src/app.rs:17247
+#: src/app.rs:17249
 msgid "Spotify rejected the image size. Choose a smaller image."
 msgstr "Spotify 拒絕了這個圖片大小，請選擇較小的圖片。"
 
 #. Translators: {error} is an error message.
-#: src/app.rs:17250
+#: src/app.rs:17252
 #, rust-format
 msgid "Couldn't upload the cover: {error}. Try again."
 msgstr "無法上傳封面：{error}。請再試一次。"
 
 #. Translators: Keep {track} unchanged. It is the name of the song,
 #. playlist, album, or artist the radio is based on, not translated.
-#: src/app.rs:30353 src/app/radio.rs:38
+#: src/app.rs:30355 src/app/radio.rs:38
 #, rust-format
 msgid "{track} Radio"
 msgstr "{track} 電台"
@@ -1801,7 +1801,7 @@ msgstr "「跟隨系統」會使用你的 Omarchy 色彩。"
 msgid "Follow system uses your desktop's light or dark appearance."
 msgstr "「跟隨系統」會使用桌面的淺色或深色外觀。"
 
-#: src/ui/settings.rs:1423 src/ui/settings.rs:2965
+#: src/ui/settings.rs:1423 src/ui/settings.rs:2962
 msgid "Language"
 msgstr "語言"
 
@@ -2196,7 +2196,7 @@ msgstr "登入"
 msgid "Sign-ins are saved in the system credential store when available."
 msgstr "登入資訊會在可用時儲存在系統的認證存放區中。"
 
-#: src/ui/settings.rs:2571 src/ui/settings.rs:2677
+#: src/ui/settings.rs:2571 src/ui/settings.rs:2670
 msgid "Checking…"
 msgstr "正在檢查…"
 
@@ -2233,95 +2233,93 @@ msgid "Update automatically"
 msgstr "自動更新"
 
 #: src/ui/settings.rs:2632
-msgid "Checks GitHub once a day. No personal data is sent."
-msgstr "每天檢查一次 GitHub，不會傳送任何個人資料。"
+msgid "This fork does not publish builds. Rebuild from source to update."
+msgstr "此分支不發布建置版本。請從原始碼重新建置以更新。"
 
-#: src/ui/settings.rs:2639
-msgid ""
-"Downloads new releases in the background and installs them the next time "
-"Spotifast starts."
-msgstr "在背景下載新版本，並在下次啟動 Spotifast 時安裝。"
+#: src/ui/settings.rs:2637
+msgid "Install a new local build to update Tumlo."
+msgstr "安裝新的本機建置版本以更新 Tumlo。"
 
-#: src/ui/settings.rs:2673 src/ui/show.rs:42
+#: src/ui/settings.rs:2666 src/ui/show.rs:42
 msgid "About"
 msgstr "關於"
 
-#: src/ui/settings.rs:2674
+#: src/ui/settings.rs:2667
 #, rust-format
 msgid "Built with {project}. Not affiliated with Spotify."
 msgstr "Built with {project}. Not affiliated with Spotify."
 
-#: src/ui/settings.rs:2676
+#: src/ui/settings.rs:2669
 msgid "Check for updates"
 msgstr "檢查更新"
 
-#: src/ui/settings.rs:2678 src/ui/dialogs.rs:178 src/ui/keys.rs:422
+#: src/ui/settings.rs:2671 src/ui/dialogs.rs:178 src/ui/keys.rs:422
 #: src/ui/topbar.rs:678
 msgid "Keyboard shortcuts"
 msgstr "鍵盤快捷鍵"
 
-#: src/ui/settings.rs:2679 src/ui/update.rs:67
+#: src/ui/settings.rs:2672 src/ui/update.rs:67
 msgid "Release notes"
 msgstr "版本資訊"
 
-#: src/ui/settings.rs:2680
+#: src/ui/settings.rs:2673
 msgid "Source code"
 msgstr "原始碼"
 
 #. Translators: {query} is the text typed into the settings search field.
-#: src/ui/settings.rs:2762
+#: src/ui/settings.rs:2759
 #, rust-format
 msgid "No settings for “{query}”"
 msgstr "沒有與「{query}」相關的設定"
 
-#: src/ui/settings.rs:2763
+#: src/ui/settings.rs:2760
 msgid "Try fewer words, or check the spelling."
 msgstr "請減少字詞，或檢查拼字。"
 
-#: src/ui/settings.rs:2784
+#: src/ui/settings.rs:2781
 msgctxt "start with your computer"
 msgid "Off"
 msgstr "關閉"
 
-#: src/ui/settings.rs:2785
+#: src/ui/settings.rs:2782
 msgid "With the window"
 msgstr "開啟視窗"
 
-#: src/ui/settings.rs:2789
+#: src/ui/settings.rs:2786
 msgid "In the menu bar"
 msgstr "在選單列中"
 
-#: src/ui/settings.rs:2791
+#: src/ui/settings.rs:2788
 msgid "In the tray"
 msgstr "在系統匣中"
 
-#: src/ui/settings.rs:2810
+#: src/ui/settings.rs:2807
 msgid "Allow Spotifast in System Settings, General, Login Items."
 msgstr "請在「系統設定」>「一般」>「登入項目」中允許 Spotifast。"
 
-#: src/ui/settings.rs:2816
+#: src/ui/settings.rs:2813
 msgid ""
 "Starting in the menu bar needs Keep music playing when the window closes. "
 "Until then, the window opens."
 msgstr ""
 "要在選單列中啟動，需要開啟「關閉視窗後繼續播放音樂」。在此之前會開啟視窗。"
 
-#: src/ui/settings.rs:2821
+#: src/ui/settings.rs:2818
 msgid ""
 "Starting in the tray needs Keep music playing when the window closes. Until "
 "then, the window opens."
 msgstr ""
 "要在系統匣中啟動，需要開啟「關閉視窗後繼續播放音樂」。在此之前會開啟視窗。"
 
-#: src/ui/settings.rs:2827
+#: src/ui/settings.rs:2824
 msgid "Open Spotifast when you log in, with its window or in the menu bar."
 msgstr "登入時開啟 Spotifast，顯示視窗或留在選單列中。"
 
-#: src/ui/settings.rs:2832
+#: src/ui/settings.rs:2829
 msgid "Open Spotifast when you log in, with its window or in the tray."
 msgstr "登入時開啟 Spotifast，顯示視窗或留在系統匣中。"
 
-#: src/ui/settings.rs:2938
+#: src/ui/settings.rs:2935
 msgctxt "language"
 msgid "System"
 msgstr "系統"
@@ -4376,6 +4374,14 @@ msgstr ""
 #: src/provider/playback/spotify.rs:90
 msgid "The configured Spotify player is not ready. Skipped this queued song."
 msgstr "已設定的 Spotify 播放器尚未就緒。已略過播放佇列中的這首歌曲。"
+
+#~ msgid "Checks GitHub once a day. No personal data is sent."
+#~ msgstr "每天檢查一次 GitHub，不會傳送任何個人資料。"
+
+#~ msgid ""
+#~ "Downloads new releases in the background and installs them the next time "
+#~ "Spotifast starts."
+#~ msgstr "在背景下載新版本，並在下次啟動 Spotifast 時安裝。"
 
 #~ msgid "Built with love by {name}"
 #~ msgstr "由 {name} 用心打造"

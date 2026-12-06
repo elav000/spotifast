@@ -2188,7 +2188,7 @@ impl App {
         self.soloist_streams
             .iter()
             .rev()
-            .find(|stream| stream.uri == uri || stream.uri.is_empty())
+            .find(|stream| stream.uri == uri && !uri.is_empty())
     }
 
     fn soloist_prefs(&self) -> crate::soloist::quality::Prefs {
